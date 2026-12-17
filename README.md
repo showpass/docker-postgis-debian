@@ -15,6 +15,7 @@ Supported tags:
 * [9.6](https://github.com/showpass/docker-postgis/tree/master/9.6)
 * [14](https://github.com/showpass/docker-postgis/tree/master/14)
 * [14-circle](https://github.com/showpass/docker-postgis/tree/master/14-circle)
+* [15](https://github.com/showpass/docker-postgis-debian/tree/master/15)
 
 
 Adapted from:
